@@ -63,3 +63,7 @@ ul {
 li {
     margin-bottom: 0.5rem;
 }
+nav a {
+    color: blue;
+    font-weight: bold;
+}
